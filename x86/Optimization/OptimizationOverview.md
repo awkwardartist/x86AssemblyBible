@@ -1,8 +1,10 @@
-# Assembly Optimization Guide
+# Assembly Optimization Overview
 
 **NOTE**: *All code examples use NASM assembly syntax, 64-bit (Linux).*
 
 Written by Braeden H. 2026 (For personal reference)
+
+*A brief overview of basic general x86 optimization topics.*
 
 ## General Concepts
 
