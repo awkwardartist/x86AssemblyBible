@@ -6,7 +6,7 @@ Written by Braeden H. 2026 (For personal reference)
 
 ## Overview
 
-This is a general reference guide for assembly basics. Sometimes I forget stupid shit, like calling convention or what is a free register, and I felt it was necissary to create a local, personal reference, as most x86 documentation is... Pretty indigestible.
+This is a general reference guide for assembly basics. Sometimes I forget stupid shit, like calling convention or what is a free register, and I felt it was necissary to create a personal reference.
 
 ## CPU Registers
 
